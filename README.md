@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-This is my personal repository for any work I will be doing in my SAPUI5 projects! 😄
+This are my personal repositories for any work I will be doing mostly related to SAP! 😄
 
 <!--
 **ElsonM/ElsonM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
